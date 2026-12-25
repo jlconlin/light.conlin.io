@@ -1,0 +1,2 @@
+/* run in the page: play the whole journey at 14x and note each chapter and caption */
+(async()=>{const seen=[],caps=new Set();APP.warp=14;APP.play();const t0=Date.now();await new Promise(r=>{const f=()=>{const c=APP.cur&&APP.cur.id;if(c&&seen.at(-1)!==c)seen.push(c);const q=document.querySelector('#caption').textContent;if(q)caps.add(q);if(!APP.tour||Date.now()-t0>45000)r();else setTimeout(f,40)};setTimeout(f,900)});return seen.join(' > ')+'\ncaptions '+caps.size+', finished '+!APP.tour+' in '+Math.round((Date.now()-t0)/1000)+'s'})()
