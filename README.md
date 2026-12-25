@@ -48,3 +48,7 @@ npx wrangler deploy
 
 - It has been checked in Chrome on a Mac, but not yet in Safari, in Firefox or on a real phone.
 - The electron-depth coefficients and the solar wind to Kp formula in the aurora chapter were written from memory and not checked against the original papers. The first accounts for 93–104% of the energy put in; the second has no such check.
+
+## License
+
+[MIT](LICENSE)
